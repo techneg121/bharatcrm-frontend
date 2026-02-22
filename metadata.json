@@ -1,0 +1,8 @@
+{
+  "name": "BharatCRM - Focused SME Growth CRM",
+  "description": "A streamlined, automation-driven CRM tailored for Indian SMEs, featuring lead management, deal pipelines, task automation, and AI-powered insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
